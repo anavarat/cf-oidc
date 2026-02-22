@@ -1,0 +1,15 @@
+auth0_domain              = "dev-xxxxxx.us.auth0.com"
+auth0_mgmt_client_id      = "<management-api-m2m-client-id>"
+auth0_mgmt_client_secret  = "<management-api-m2m-client-secret>"
+
+cloudflare_api_token      = "<cloudflare-api-token>"
+cloudflare_account_id     = "<cloudflare-account-id>"
+cloudflare_team_name      = "your-team"
+
+app_name                  = "cf-access-edgeroom"
+cloudflare_oidc_idp_name  = "Auth0 OIDC"
+
+# Optional
+cloudflare_oidc_scopes       = ["openid", "profile", "email"]
+cloudflare_oidc_pkce_enabled = false
+session_logout_urls          = []
